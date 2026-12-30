@@ -1,0 +1,8 @@
+{
+  "name": "Ch 14 Maps And Locations",
+  "description": "Imported from GitHub: ShreejiEducationZone/We-the-Travellers-I",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
