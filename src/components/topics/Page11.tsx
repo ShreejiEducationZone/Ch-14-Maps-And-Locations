@@ -41,7 +41,7 @@ const ANTHILL_STEPS: AnthillStep[] = [
   {
     id: 'a',
     question: '(a) To get to the laddoos, the ant has to crawl ___ cm towards ___.',
-    options: ['2 cm towards east', '1 cm towards east', '3 cm towards east', '2 cm towards west'],
+    options: ['1 cm towards east', '2 cm towards east', '3 cm towards east', '2 cm towards west'],
     correct: '2 cm towards east',
     targetPath: [
       [5, 5],
@@ -53,7 +53,7 @@ const ANTHILL_STEPS: AnthillStep[] = [
   {
     id: 'b',
     question: '(b) To get to the sugar, the ant has to crawl ___ cm in the ___ direction.',
-    options: ['3 cm towards north', '2 cm towards north', '3 cm towards south', '4 cm towards east'],
+    options: ['2 cm towards north', '3 cm towards south', '3 cm towards north', '4 cm towards east'],
     correct: '3 cm towards north',
     targetPath: [
       [5, 5],
@@ -67,8 +67,8 @@ const ANTHILL_STEPS: AnthillStep[] = [
     id: 'c',
     question: '(c) To get to the bread, the ant has to crawl ___ cm in the ___ direction; then ___ cm in the ___ direction.',
     options: [
-      '3 cm west, then 2 cm south',
       '2 cm west, then 2 cm south',
+      '3 cm west, then 2 cm south',
       '3 cm east, then 2 cm north',
       '4 cm west, then 2 cm south',
     ],
@@ -87,9 +87,9 @@ const ANTHILL_STEPS: AnthillStep[] = [
     id: 'd',
     question: '(d) To get to the apple, the ant needs to crawl ___ cm towards ___, then ___ cm towards ___, and finally ___ cm towards ___.',
     options: [
-      '4 cm south, 2 cm east, then 2 cm north (8 cm total)',
       '2 cm south, 4 cm east, then 2 cm north (8 cm total)',
       '3 cm south, 2 cm east, then 1 cm north (6 cm total)',
+      '4 cm south, 2 cm east, then 2 cm north (8 cm total)',
     ],
     correct: '4 cm south, 2 cm east, then 2 cm north (8 cm total)',
     targetPath: [
@@ -108,7 +108,7 @@ const ANTHILL_STEPS: AnthillStep[] = [
   {
     id: 'shortest',
     question: 'Identify other routes to reach the point where apple is located. Which one is the shortest?',
-    options: ['4 cm (2 cm east + 2 cm south)', '6 cm (3 cm east + 3 cm south)', '8 cm (only 8 cm is possible)'],
+    options: ['6 cm (3 cm east + 3 cm south)', '4 cm (2 cm east + 2 cm south)', '8 cm (only 8 cm is possible)'],
     correct: '4 cm (2 cm east + 2 cm south)',
     targetPath: [
       [5, 5],
@@ -122,7 +122,7 @@ const ANTHILL_STEPS: AnthillStep[] = [
   {
     id: 'bonus-shorter-by',
     question: 'How much shorter is the 4 cm route to the Apple compared to the 8 cm dotted route?',
-    options: ['4 cm shorter', '2 cm shorter', '6 cm shorter', '8 cm shorter'],
+    options: ['2 cm shorter', '4 cm shorter', '6 cm shorter', '8 cm shorter'],
     correct: '4 cm shorter',
     targetPath: [
       [5, 5],
@@ -137,7 +137,7 @@ const ANTHILL_STEPS: AnthillStep[] = [
   {
     id: 'bonus-laddoos-to-apple',
     question: 'From the Laddoos at (7, 5), how far and in which direction must the ant crawl to reach the Apple?',
-    options: ['2 cm towards south', '2 cm towards north', '3 cm towards east', '2 cm towards west'],
+    options: ['2 cm towards north', '3 cm towards east', '2 cm towards south', '2 cm towards west'],
     correct: '2 cm towards south',
     targetPath: [
       [7, 5],
@@ -150,7 +150,7 @@ const ANTHILL_STEPS: AnthillStep[] = [
   {
     id: 'bonus-farthest',
     question: 'Along the printed red dotted trails from the Anthill, which food item is farthest from home?',
-    options: ['Apple (8 cm)', 'Bread (5 cm)', 'Sugar (3 cm)', 'Laddoos (2 cm)'],
+    options: ['Laddoos (2 cm)', 'Sugar (3 cm)', 'Bread (5 cm)', 'Apple (8 cm)'],
     correct: 'Apple (8 cm)',
     targetPath: [
       [5, 5],

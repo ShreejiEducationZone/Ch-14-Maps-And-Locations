@@ -5,10 +5,18 @@ import { Mascot3D } from '../mascot/Mascot3D';
 import { MascotMood } from '../mascot/mascotTypes';
 import bharatpurCranesArt from '../../assets/images/ch14_bharatpur_cranes_1796819309576.jpg';
 import delhiZooBusArt from '../../assets/images/ch14_delhi_zoo_bus_1796819310532.jpg';
+import charGirlExplorer from '../../assets/images/char_girl_explorer.webp';
+import charBoyCurious from '../../assets/images/char_boy_curious.webp';
+import charManuGuide from '../../assets/images/char_manu_guide.webp';
+import charSiberianCrane from '../../assets/images/char_siberian_crane.webp';
 
 export const MAP_ART = {
   bharatpurCranes: bharatpurCranesArt,
   delhiZooBus: delhiZooBusArt,
+  girlExplorer: charGirlExplorer,
+  boyCurious: charBoyCurious,
+  manuGuide: charManuGuide,
+  siberianCrane: charSiberianCrane,
 } as const;
 
 export type MapWorldTheme = 'sunrise' | 'meadow' | 'room' | 'city' | 'metro' | 'zoo';

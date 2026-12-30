@@ -31,7 +31,7 @@ const BUS_STEPS: BusBlankStep[] = [
     sentence:
       'The bus will start from the parking area. It will go north and then it will take a right turn onto _____ to reach Stop 1(S1).',
     question: 'The bus starts from the parking area, goes north, and takes a right turn onto which road?',
-    options: ['Hospital Road', 'Market Road', 'Park Road'],
+    options: ['Market Road', 'Hospital Road', 'Park Road'],
     correct: 'Hospital Road',
     targetProgress: 0.34,
     clue: 'Look along the top road — the Hospital sits right beside it!',
@@ -51,7 +51,7 @@ const BUS_STEPS: BusBlankStep[] = [
     sentence:
       'To reach Stop 2(S2), it will turn _____ (right/left) onto Park Road.',
     question: 'To reach Stop 2(S2) from Hospital Road, which way does the bus turn?',
-    options: ['Right', 'Left'],
+    options: ['Left', 'Right'],
     correct: 'Right',
     targetProgress: 0.72,
     clue: 'Facing East then turning South down Park Road is a Right turn!',
@@ -61,7 +61,7 @@ const BUS_STEPS: BusBlankStep[] = [
     sentence:
       'After heading down Park Road, it turns right onto _____ to reach Stop 2(S2).',
     question: 'Which road runs past the Shopping Centre where Stop 2(S2) is located?',
-    options: ['Market Road', 'Hospital Road', 'Park Road'],
+    options: ['Hospital Road', 'Park Road', 'Market Road'],
     correct: 'Market Road',
     targetProgress: 0.88,
     clue: 'The Shopping Centre sits right beside Market Road at the bottom!',
@@ -79,7 +79,7 @@ const BUS_STEPS: BusBlankStep[] = [
   {
     id: 'bonus-park-west',
     question: 'When the bus drives South down Park Road, whose house sits right on the West side of Park Road?',
-    options: ['Jaideep’s House', 'Prem’s House', 'Lali’s House', 'Tinku’s House'],
+    options: ['Prem’s House', 'Jaideep’s House', 'Lali’s House', 'Tinku’s House'],
     correct: 'Jaideep’s House',
     targetProgress: 1.0,
     clue: 'Look just West (left) of Park Road between Hospital Road and Market Road!',
@@ -89,9 +89,9 @@ const BUS_STEPS: BusBlankStep[] = [
     id: 'bonus-ew-roads',
     question: 'Which two roads run horizontally from West to East across the map?',
     options: [
-      'Hospital Road & Market Road',
       'Park Road & Hospital Road',
       'Market Road & Park Road',
+      'Hospital Road & Market Road',
     ],
     correct: 'Hospital Road & Market Road',
     targetProgress: 1.0,
@@ -101,7 +101,7 @@ const BUS_STEPS: BusBlankStep[] = [
   {
     id: 'bonus-s2-s1',
     question: 'Looking at the whole map, Stop 1 (S1) is in which direction from Stop 2 (S2)?',
-    options: ['North-East', 'South-West', 'North-West', 'South-East'],
+    options: ['South-West', 'North-West', 'North-East', 'South-East'],
     correct: 'North-East',
     targetProgress: 1.0,
     clue: 'From S2 at the bottom-left, S1 is up (North) and to the right (East) = North-East!',

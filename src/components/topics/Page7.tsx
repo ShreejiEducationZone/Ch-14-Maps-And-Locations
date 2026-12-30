@@ -30,9 +30,9 @@ const MISSIONS: NeighborhoodMission[] = [
     id: 'a',
     question: "(a) Whose houses are situated to the east of Jaideep's house?",
     options: [
-      "Prem's House & Raju's House",
       "Ravi's House & Rohan's House",
       "Tinku's House & Golu's House",
+      "Prem's House & Raju's House",
       "Lali's House only",
     ],
     correct: "Prem's House & Raju's House",
@@ -43,8 +43,8 @@ const MISSIONS: NeighborhoodMission[] = [
     id: 'b',
     question: "(b) Mark the route from Ravi's house to the children's park.",
     options: [
-      "North on West street → Right (East) on Hospital Road → Children's Park",
       "South to Market Road → West past Shopping Centre → North past Raju's House",
+      "North on West street → Right (East) on Hospital Road → Children's Park",
       'Straight West through the trees directly into the park',
     ],
     correct: "North on West street → Right (East) on Hospital Road → Children's Park",
@@ -60,7 +60,7 @@ const MISSIONS: NeighborhoodMission[] = [
   {
     id: 'c',
     question: "(c) Which stop is closer to Lali's house?",
-    options: ['Stop 1 (S1)', 'Stop 2 (S2)'],
+    options: ['Stop 2 (S2)', 'Stop 1 (S1)'],
     correct: 'Stop 1 (S1)',
     focusLandmark: 'lali',
     routePath: [
@@ -75,9 +75,9 @@ const MISSIONS: NeighborhoodMission[] = [
     id: 'd',
     question: '(d) Golu is running late. Trace the route to help him reach the nearest bus stop.',
     options: [
-      'Walk North onto Hospital Road, then East to Stop 1 (S1)',
       'Walk South past Jaideep’s house to Stop 2 (S2)',
       'Walk West past Lali’s house and South to Parking',
+      'Walk North onto Hospital Road, then East to Stop 1 (S1)',
     ],
     correct: 'Walk North onto Hospital Road, then East to Stop 1 (S1)',
     focusLandmark: 'golu',
@@ -92,8 +92,8 @@ const MISSIONS: NeighborhoodMission[] = [
     id: 'e',
     question: '(e) In which direction would Prem have to move to reach Stop 2?',
     options: [
-      'South on Park Road, then West on Market Road (South-West)',
       'North on Park Road, then East to Children’s Park',
+      'South on Park Road, then West on Market Road (South-West)',
       'Straight West through Jaideep’s house',
     ],
     correct: 'South on Park Road, then West on Market Road (South-West)',
@@ -109,7 +109,7 @@ const MISSIONS: NeighborhoodMission[] = [
   {
     id: 'bonus-west-golu',
     question: 'Which house sits directly West of Golu’s House along Hospital Road?',
-    options: ["Tinku's House", "Jaideep's House", "Prem's House", "Raju's House"],
+    options: ["Jaideep's House", "Tinku's House", "Prem's House", "Raju's House"],
     correct: "Tinku's House",
     focusLandmark: 'golu',
     clue: 'Look immediately to the left (West) of Golu’s House!',
@@ -118,7 +118,7 @@ const MISSIONS: NeighborhoodMission[] = [
   {
     id: 'bonus-north-hospital',
     question: 'Which important building sits on the North side of Hospital Road?',
-    options: ['Hospital', 'Shopping Centre', 'Parking', 'Basketball Court'],
+    options: ['Shopping Centre', 'Parking', 'Hospital', 'Basketball Court'],
     correct: 'Hospital',
     focusLandmark: 'hospital',
     clue: 'Look above (North of) Hospital Road on the 3D map!',
@@ -127,7 +127,7 @@ const MISSIONS: NeighborhoodMission[] = [
   {
     id: 'bonus-ravi-south',
     question: 'Among Lali’s, Rohan’s, and Ravi’s houses on the West road, whose house is furthest South?',
-    options: ["Ravi's House", "Lali's House", "Rohan's House"],
+    options: ["Lali's House", "Rohan's House", "Ravi's House"],
     correct: "Ravi's House",
     focusLandmark: 'ravi',
     clue: 'Lali is furthest North, Rohan is in the middle, and Ravi is closest to Market Road in the South!',
